@@ -1,0 +1,40 @@
+header{
+background-color:rgb(171, 206, 223);
+padding: 70px;
+H1{text-align: center;}
+text-align: center;
+word-spacing: 15px;
+}
+body{
+border: 2cm;
+background-color: rgba(236, 243, 37, 0.366);
+color: maroon;
+
+
+}
+image{
+width: 1500;
+size: 100cm;
+
+}
+h3{text-align: center;}
+
+#p1{text-align: center;}
+
+#card{ align-items: center;}
+
+footer{
+    background-color: navy;
+    color: aliceblue;
+    font-size: small;
+    text-align: center;
+     font-weight: bold;
+     padding: 70px;
+     width: 100%;
+}
+button{
+    background-color: navy;
+    text-align: center;
+    color: aliceblue;
+    align-self: center;
+}
